@@ -1,27 +1,27 @@
 import type { Metadata, Viewport } from 'next'
-import { Readex_Pro } from 'next/font/google'
+import { IBM_Plex_Sans_Arabic, JetBrains_Mono, Space_Grotesk } from 'next/font/google'
 import '../globals.css'
 import { locales, type Locale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/get-dictionary'
 import { profile, siteUrl } from '@/lib/data'
 import photo from '@/assets/mohammed.jpg'
 
-const readex = Readex_Pro({
+const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', display: 'swap' })
+const arabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic', 'latin'],
-  variable: '--font-readex',
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-arabic',
   display: 'swap',
 })
+const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' })
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#F3F5F9' },
-    { media: '(prefers-color-scheme: dark)', color: '#0D1322' },
-  ],
-  colorScheme: 'light dark',
+  themeColor: '#05070d',
+  colorScheme: 'dark',
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
@@ -116,7 +116,7 @@ export default async function LocaleLayout({
   const dir = locale === 'ar' ? 'rtl' : 'ltr'
 
   return (
-    <html lang={locale} dir={dir} className={readex.variable}>
+    <html lang={locale} dir={dir} className={`${display.variable} ${arabic.variable} ${mono.variable}`}>
       <body>
         {children}
         <script

@@ -83,5 +83,5 @@ export const skillGroups: { key: SkillKey; items: string[] }[] = [
 
 export type SkillKey = 'languages' | 'frontend' | 'backend' | 'mobile' | 'ai' | 'data' | 'devops' | 'seo'
 
-export const SECTION_IDS = ['about', 'experience', 'projects', 'skills', 'practices', 'education', 'contact'] as const
+export const SECTION_IDS = ['expertise', 'projects', 'skills', 'process', 'journey', 'contact'] as const
 export type SectionId = (typeof SECTION_IDS)[number]

@@ -5,7 +5,8 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['var(--font-readex)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-display)', 'var(--font-arabic)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-mono)', 'ui-monospace', 'monospace'],
       },
       colors: {
         bg: 'var(--bg)',
