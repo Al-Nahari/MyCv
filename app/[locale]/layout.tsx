@@ -4,6 +4,7 @@ import '../globals.css'
 import { locales, type Locale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/get-dictionary'
 import { profile, siteUrl } from '@/lib/data'
+import photo from '@/assets/mohammed.jpg'
 
 const readex = Readex_Pro({
   subsets: ['arabic', 'latin'],
@@ -79,6 +80,7 @@ function personJsonLd(locale: Locale, description: string) {
         alternateName: [profile.nameAr, 'Mohammed Al-Nahari', 'محمد النهاري'],
         description,
         jobTitle: 'Full-Stack Developer and AI Engineer',
+        image: `${siteUrl}${photo.src}`,
         url: siteUrl,
         email: `mailto:${profile.email}`,
         telephone: profile.phone,

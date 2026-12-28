@@ -9,7 +9,7 @@
   --surface: #ffffff;
   --ink: #152036;
   --text: #2b3650;
-  --muted: #5a6479;
+  --muted: #4f5a70;
   --line: #d9dee8;
   --accent: #2747c9;
   --frame: #ffffff;
@@ -18,6 +18,12 @@
   --g3: #d8a01e;
   --g4: #b4233c;
   --ok: #0e9f6e;
+  --ok-ring: #c6ecdf;
+  --chip-bg: #e6ebfb;
+  --chip-border: #c3cdf2;
+  --chip-text: #14235e;
+  --link-underline: #9fb0ea;
+  --selection: #c9d3f7;
   color-scheme: light dark;
 }
 
@@ -27,7 +33,7 @@
     --surface: #141b2e;
     --ink: #e6eaf3;
     --text: #c3cadb;
-    --muted: #949fb8;
+    --muted: #a8b2c8;
     --line: #253049;
     --accent: #93a6ff;
     --frame: #1a2238;
@@ -36,6 +42,12 @@
     --g3: #e3b13a;
     --g4: #d0475d;
     --ok: #22b583;
+    --ok-ring: #12443a;
+    --chip-bg: #1d2848;
+    --chip-border: #34447a;
+    --chip-text: #eef1fb;
+    --link-underline: #5266b8;
+    --selection: #34447a;
   }
 }
 
@@ -60,7 +72,7 @@
     line-height: 1.9;
   }
   ::selection {
-    background: color-mix(in srgb, var(--accent) 25%, transparent);
+    background: var(--selection);
     color: var(--ink);
   }
   :focus-visible {
@@ -111,6 +123,18 @@
   }
   .content {
     @apply pb-24 lg:py-24;
+  }
+
+  .portrait {
+    @apply mb-8 w-36 lg:w-44;
+  }
+  .portrait-pane {
+    @apply relative -mt-px aspect-[4/5] overflow-hidden rounded-b-xl;
+    margin-inline: 1.67%;
+    background: var(--frame);
+    border: 4px solid var(--frame);
+    border-top-width: 3px;
+    box-shadow: 0 0 0 1px var(--line);
   }
 
   .display {
@@ -173,9 +197,9 @@
   .chip {
     @apply rounded-md px-2 py-0.5 text-[0.8125rem] font-medium;
     line-height: 1.6;
-    color: var(--ink);
-    background: color-mix(in srgb, var(--accent) 9%, var(--surface));
-    border: 1px solid color-mix(in srgb, var(--accent) 14%, transparent);
+    color: var(--chip-text);
+    background-color: var(--chip-bg);
+    border: 1px solid var(--chip-border);
   }
 
   .project {
@@ -223,7 +247,7 @@
   .text-link {
     color: var(--ink);
     text-decoration-line: underline;
-    text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+    text-decoration-color: var(--link-underline);
     text-decoration-thickness: 1px;
     text-underline-offset: 0.3em;
     transition: color 150ms ease, text-decoration-color 150ms ease;
@@ -272,7 +296,7 @@
   .status-dot {
     @apply inline-block h-2 w-2 rounded-full;
     background: var(--ok);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 22%, transparent);
+    box-shadow: 0 0 0 3px var(--ok-ring);
   }
 
   .nav-link {
@@ -361,9 +385,13 @@
     max-height: none;
     padding: 0 0 12pt;
   }
-  .sidebar svg {
-    width: 56px;
+  .portrait {
+    width: 90px;
     margin-bottom: 8pt;
+  }
+  .portrait-pane {
+    box-shadow: none;
+    border-color: #fff;
   }
   .display {
     font-size: 22pt;

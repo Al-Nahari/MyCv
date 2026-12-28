@@ -27,7 +27,7 @@ function sector(a0: number, a1: number) {
 export default function Qamariya({ className = '' }: { className?: string }) {
   const step = 180 / SEGMENTS
   return (
-    <svg viewBox="0 0 120 66" className={className} role="img" aria-hidden="true" focusable="false">
+    <svg viewBox="0 0 120 63" className={className} role="img" aria-hidden="true" focusable="false">
       <path d={`M ${CX - 58} ${CY} A 58 58 0 0 1 ${CX + 58} ${CY} Z`} fill="var(--frame)" />
       {Array.from({ length: SEGMENTS }, (_, i) => (
         <path

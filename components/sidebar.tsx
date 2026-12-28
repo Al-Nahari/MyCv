@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Github, Mail, MessageCircle, Send, Facebook, Instagram, MapPin } from 'lucide-react'
-import Qamariya from '@/components/qamariya'
+import Portrait from '@/components/portrait'
 import SectionNav from '@/components/section-nav'
 import PrintButton from '@/components/print-button'
 import { profile } from '@/lib/data'
@@ -22,7 +22,7 @@ export default function Sidebar({ dict, locale }: { dict: Dictionary; locale: Lo
   return (
     <header className="sidebar">
       <div>
-        <Qamariya className="mb-8 w-24 sm:w-28" />
+        <Portrait alt={dict.person.fullName} />
         <h1 className="display">{dict.person.name}</h1>
         <p className="mt-3 text-lg font-medium text-ink">{dict.person.role}</p>
         <p className="mt-4 max-w-[34ch] text-muted">{dict.person.tagline}</p>
