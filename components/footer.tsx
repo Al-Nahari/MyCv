@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Github, Linkedin, Mail, ArrowUp } from 'lucide-react'
+import { ArrowUp } from 'lucide-react'
 import type { Dictionary } from '@/lib/i18n/en'
 import { socialMeta } from '@/lib/data'
 
@@ -18,11 +18,8 @@ export default function Footer({ dict, navDict }: { dict: Dictionary['footer']; 
     { href: '#contact', label: navDict.contact },
   ]
 
-  const connectItems = [
-    { icon: Mail, label: 'Email', href: socialMeta[0].href },
-    { icon: Linkedin, label: 'LinkedIn', href: socialMeta[1].href },
-    { icon: Github, label: 'GitHub', href: socialMeta[2].href },
-  ]
+  const connectLabels = ['Email', 'WhatsApp', 'Telegram', 'GitHub', 'Facebook', 'Instagram']
+  const connectItems = socialMeta.map((meta, i) => ({ icon: meta.icon, label: connectLabels[i], href: meta.href }))
 
   return (
     <footer className="relative border-t border-[rgba(255,255,255,0.06)] bg-[#05070d]">
@@ -30,7 +27,7 @@ export default function Footer({ dict, navDict }: { dict: Dictionary['footer']; 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
           <div>
             <h3 className="text-2xl font-extrabold font-[family-name:var(--font-space-grotesk)] gradient-text mb-4">
-              Mohammed Al-Nahari
+              {dict.name}
             </h3>
             <p className="text-[#93a0b8] text-sm leading-relaxed max-w-xs">
               {dict.tagline}
@@ -71,7 +68,7 @@ export default function Footer({ dict, navDict }: { dict: Dictionary['footer']; 
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-8 border-t border-[rgba(255,255,255,0.06)]">
           <p className="text-[#5b6478] text-sm">
-            &copy; {currentYear} Mohammed Al-Nahari. {dict.rights}
+            &copy; {currentYear} {dict.name}. {dict.rights}
           </p>
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

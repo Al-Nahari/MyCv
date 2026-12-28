@@ -3,7 +3,7 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef, useState, type MouseEvent } from 'react'
 import { ExternalLink, Github, ArrowUpRight, Circle } from 'lucide-react'
-import { projectMeta } from '@/lib/data'
+import { projectMeta, profile } from '@/lib/data'
 import type { Dictionary } from '@/lib/i18n/en'
 
 type ProjectItem = Dictionary['projects']['items'][number]
@@ -106,26 +106,30 @@ function ProjectCard({
         </div>
 
         <div className="flex items-center gap-5">
-          <a
-            href={meta.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-cursor-hover
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#eef2fb] hover:text-[#5e94ff] transition-colors"
-          >
-            <ExternalLink size={16} />
-            {dict.liveDemo}
-          </a>
-          <a
-            href={meta.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-cursor-hover
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#eef2fb] hover:text-[#5e94ff] transition-colors"
-          >
-            <Github size={16} />
-            {dict.sourceCode}
-          </a>
+          {meta.liveUrl && (
+            <a
+              href={meta.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor-hover
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#eef2fb] hover:text-[#5e94ff] transition-colors"
+            >
+              <ExternalLink size={16} />
+              {dict.liveDemo}
+            </a>
+          )}
+          {meta.githubUrl && (
+            <a
+              href={meta.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor-hover
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#eef2fb] hover:text-[#5e94ff] transition-colors"
+            >
+              <Github size={16} />
+              {dict.sourceCode}
+            </a>
+          )}
         </div>
       </div>
     </motion.article>
@@ -163,7 +167,7 @@ export default function Projects({ dict }: { dict: Dictionary['projects'] }) {
           className="mt-12 text-center"
         >
           <a
-            href="https://github.com/mohammed-alnahari"
+            href={profile.github}
             target="_blank"
             rel="noopener noreferrer"
             data-cursor-hover

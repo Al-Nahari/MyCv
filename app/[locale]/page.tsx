@@ -14,7 +14,6 @@ import Projects from '@/components/sections/projects'
 import Skills from '@/components/sections/skills'
 import Experience from '@/components/sections/experience'
 import Education from '@/components/sections/education'
-import Certifications from '@/components/sections/certifications'
 import Contact from '@/components/sections/contact'
 import { locales, type Locale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/get-dictionary'
@@ -58,7 +57,6 @@ export default async function Home({
       <Skills dict={dict.skills} />
       <Experience dict={dict.experience} />
       <Education dict={dict.education} />
-      <Certifications dict={dict.certifications} />
       <Contact dict={dict.contact} />
       <Footer dict={dict.footer} navDict={dict.nav} />
     </main>

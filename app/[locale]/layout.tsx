@@ -16,6 +16,13 @@ const spaceGrotesk = Space_Grotesk({
   display: 'swap',
 })
 
+// Set NEXT_PUBLIC_SITE_URL once a custom domain exists; Vercel provides its production URL automatically.
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : 'http://localhost:3000')
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
@@ -29,28 +36,28 @@ export async function generateMetadata({
   const dict = await getDictionary(locale)
 
   return {
+    metadataBase: new URL(siteUrl),
     title: dict.meta.title,
     description: dict.meta.description,
     keywords: [
-      'Mohammed Al-Nahari', 'Full-Stack Developer', 'Mobile Developer', 'IT Engineer',
-      'Next.js', 'Angular', 'Django', 'FastAPI', 'Flutter', 'TypeScript', 'PostgreSQL',
-      'Docker', 'Saudi Arabia', 'Riyadh', 'Software Engineer', 'Web Developer', 'Mobile App Developer',
+      'Mohammed Al-Nahari', 'محمد النهاري', 'محمد عبدالكريم النهاري', 'Full-Stack Developer',
+      'AI Engineer', 'Software Developer', 'Freelancer', 'Next.js', 'Angular', 'Django', 'FastAPI',
+      'Flutter', 'Python', 'PyTorch', 'Computer Vision', 'Arabic NLP', 'Power BI', 'Yemen', 'Dhamar',
+      'Thamar University', 'اليمن', 'ذمار',
     ],
-    authors: [{ name: 'Mohammed Al-Nahari' }],
+    authors: [{ name: 'Mohammed Abdulkarim Al-Nahari', url: 'https://github.com/Al-Nahari' }],
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
-      url: `https://mohammed-alnahari.com/${locale}`,
+      url: `/${locale}`,
       siteName: 'Mohammed Al-Nahari Portfolio',
-      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: dict.meta.title }],
-      locale: locale === 'ar' ? 'ar_SA' : 'en_US',
+      locale: locale === 'ar' ? 'ar_YE' : 'en_US',
       type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
       title: dict.meta.title,
       description: dict.meta.description,
-      images: ['/og-image.png'],
     },
     robots: {
       index: true,
@@ -58,10 +65,10 @@ export async function generateMetadata({
       googleBot: { index: true, follow: true, 'max-video-preview': -1, 'max-image-preview': 'large', 'max-snippet': -1 },
     },
     alternates: {
-      canonical: `https://mohammed-alnahari.com/${locale}`,
+      canonical: `/${locale}`,
       languages: {
-        en: 'https://mohammed-alnahari.com/en',
-        ar: 'https://mohammed-alnahari.com/ar',
+        en: '/en',
+        ar: '/ar',
       },
     },
   }

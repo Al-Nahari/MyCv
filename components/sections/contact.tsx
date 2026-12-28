@@ -3,7 +3,7 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 import { Send, ArrowUpRight } from 'lucide-react'
-import { socialMeta } from '@/lib/data'
+import { socialMeta, profile } from '@/lib/data'
 import type { Dictionary } from '@/lib/i18n/en'
 
 export default function Contact({ dict }: { dict: Dictionary['contact'] }) {
@@ -49,7 +49,7 @@ export default function Contact({ dict }: { dict: Dictionary['contact'] }) {
             className="magnetic-btn text-lg flex items-center gap-3"
           >
             <Send size={20} />
-            hello@mohammed-alnahari.com
+            <span dir="ltr">{profile.email}</span>
           </a>
         </motion.div>
 
@@ -80,7 +80,7 @@ export default function Contact({ dict }: { dict: Dictionary['contact'] }) {
                 <h3 className="text-lg font-bold mb-2 font-[family-name:var(--font-space-grotesk)]">
                   {social.label}
                 </h3>
-                <p className="text-[#93a0b8] text-sm mb-4 break-all">{social.value}</p>
+                <p dir="auto" className="text-[#93a0b8] text-sm mb-4 break-all">{social.value}</p>
                 <div className="inline-flex items-center gap-1 text-sm text-[#3e7bfa] font-medium group-hover:gap-2 transition-all">
                   {dict.connect}
                   <ArrowUpRight size={14} />

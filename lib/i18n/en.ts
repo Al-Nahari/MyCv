@@ -1,8 +1,8 @@
 const en = {
   meta: {
-    title: 'Mohammed Al-Nahari | Full-Stack & Mobile Developer | IT Engineer',
+    title: 'Mohammed Al-Nahari | Full-Stack Developer & AI Engineer',
     description:
-      'Mohammed Al-Nahari is an IT Engineer and Full-Stack Developer specializing in Next.js, Angular, Django, FastAPI, Flutter, and modern web technologies. Building scalable, high-performance applications.',
+      'Mohammed Abdulkarim Al-Nahari — Yemeni software developer from Dhamar with a B.Sc. in Information Technology from Thamar University. Builds web, mobile and desktop applications, data dashboards, and AI solutions including Arabic language models and computer vision systems.',
   },
   nav: {
     about: 'About',
@@ -11,100 +11,94 @@ const en = {
     skills: 'Skills',
     experience: 'Experience',
     education: 'Education',
-    certifications: 'Certifications',
+    certifications: 'Training',
     contact: 'Contact',
     cta: "Let's Talk",
   },
   hero: {
-    badge: 'Available for new opportunities',
+    badge: 'Available for freelance projects & job opportunities',
     firstName: 'Mohammed',
     lastName: 'Al-Nahari',
     subtitle:
-      'IT Engineer & Full-Stack/Mobile Developer specializing in Next.js, Angular, Django, FastAPI, and Flutter. I build scalable, high-performance applications that solve real business problems.',
+      'Full-Stack Software Developer and AI Engineer from Yemen. I build web, mobile and desktop applications, data dashboards, and practical AI systems — from Arabic language models to computer vision.',
     ctaPrimary: 'View My Work',
     ctaSecondary: 'Hire Me',
   },
   about: {
     label: 'About Me',
-    titleLine1: 'Engineer who ships',
-    titleLine2: 'real products',
+    titleLine1: 'Developer who builds',
+    titleLine2: 'real solutions',
     intro:
-      "I'm Mohammed Al-Nahari, an Information Technology Engineer based in Riyadh, Saudi Arabia. I specialize in building full-stack web applications, REST APIs, and cross-platform mobile apps. From Django and FastAPI backends to Next.js and Angular frontends, and Flutter mobile apps — I deliver end-to-end solutions that are scalable, maintainable, and production-ready.",
+      "I'm Mohammed Abdulkarim Al-Nahari, a software developer based in Dhamar, Yemen, holding a B.Sc. in Information Technology from Thamar University (class of 2024–2025). I work as a freelance developer, building web, mobile and desktop applications, designing databases, analyzing data, and developing AI and machine learning solutions. I'm currently enrolled in the government-sponsored AI Engineers Preparation Program in Dhamar, deepening my work in artificial intelligence.",
     highlights: [
       {
-        title: 'Full-Stack Expertise',
+        title: 'Full-Stack Development',
         description:
-          'Building robust backend systems with Django & FastAPI, and modern frontends with Next.js and Angular. Proficient in TypeScript and Python ecosystems.',
+          'Web platforms with Next.js, React and Angular on the front end, and Django, Django REST Framework, FastAPI and PHP on the back end — plus Flutter mobile apps and C# desktop systems.',
       },
       {
-        title: 'Cross-Platform Mobile',
+        title: 'Artificial Intelligence',
         description:
-          'Developing high-performance mobile experiences with Flutter and Angular, delivering apps that feel native on any device.',
+          'Trained an Arabic language model from scratch, built a multi-camera vehicle tracking system, and designed a neuro-symbolic clinical training platform with LoRA-tuned language models.',
       },
       {
-        title: 'Production Ready',
+        title: 'Delivered for Clients',
         description:
-          'Delivered production-ready solutions including mazalat-riyadh.com — a live business platform built with Next.js serving real users.',
+          'As a freelancer I deliver production websites such as mazalat-riyadh.com — a live Next.js business site for a shades and fences installation company in Riyadh.',
       },
     ],
-    statsTitle: 'By the numbers',
+    statsTitle: 'At a glance',
     stats: [
-      { value: '5+', label: 'Years Experience' },
-      { value: '50+', label: 'Projects Delivered' },
-      { value: '20+', label: 'Happy Clients' },
-      { value: '3', label: 'Production Apps' },
+      { value: '25+', label: 'Public GitHub Repositories' },
+      { value: '4', label: 'AI & ML Projects' },
+      { value: '7', label: 'Programming Languages' },
+      { value: 'B.Sc.', label: 'Information Technology' },
     ],
   },
   services: {
     label: 'Services',
     title: 'What I can do for you',
     subtitle:
-      'I offer end-to-end development services to help you build, scale, and maintain modern digital products.',
+      'Freelance development services — from a business website to a complete system with a mobile app and an AI component.',
     items: [
       {
-        title: 'Full-Stack Development',
+        title: 'Web Development',
         description:
-          'End-to-end web application development with modern frameworks like Next.js, Angular, and Django. From database design to responsive UI, I deliver complete solutions.',
+          'Fast, responsive, SEO-friendly websites and web applications with Next.js, React and Angular.',
       },
       {
-        title: 'Backend Development',
+        title: 'Backend & APIs',
         description:
-          'Scalable REST APIs and microservices with Django, Django REST Framework, and FastAPI. Clean architecture, high performance, and security-first approach.',
+          'REST APIs and backend systems with Django, Django REST Framework, FastAPI and PHP — with authentication, background jobs and clean architecture.',
       },
       {
-        title: 'Mobile App Development',
-        description:
-          'Cross-platform mobile applications with Flutter and Angular. Native performance, beautiful UI, and seamless user experiences on iOS and Android.',
+        title: 'Mobile Apps',
+        description: 'Cross-platform mobile applications for Android and iOS built with Flutter.',
       },
       {
-        title: 'Frontend Development',
+        title: 'AI & Machine Learning',
         description:
-          'Modern, responsive frontends with Next.js, Angular, React, and TypeScript. Pixel-perfect UI, smooth animations, and optimal performance.',
+          'Custom AI solutions: language models, Arabic NLP, model fine-tuning with LoRA, and integrating models into real applications.',
       },
       {
-        title: 'API Development & Integration',
-        description:
-          'RESTful and GraphQL APIs with Django REST Framework and FastAPI. Third-party integrations, authentication systems, and comprehensive documentation.',
+        title: 'Computer Vision',
+        description: 'Object detection, tracking and re-identification pipelines for video and camera systems.',
+      },
+      {
+        title: 'Data Analysis & Dashboards',
+        description: 'Turning raw data into clear insights and interactive dashboards with Power BI and Python.',
       },
       {
         title: 'Database Design',
-        description:
-          'Efficient database schema design with PostgreSQL, MySQL, and MongoDB. Query optimization, indexing strategies, and data migration.',
+        description: 'Designing and optimizing databases with PostgreSQL, MySQL, SQL Server and SQLite.',
       },
       {
-        title: 'System Architecture',
-        description:
-          'Scalable microservices architecture, monolith-to-microservices migration, and system design for high-traffic applications.',
+        title: 'Desktop Applications',
+        description: 'Management and business systems for Windows built with C# and .NET.',
       },
       {
-        title: 'DevOps & Deployment',
-        description:
-          'CI/CD pipelines with GitHub Actions, containerization with Docker, and cloud deployment on Vercel, AWS, and other platforms.',
-      },
-      {
-        title: 'Performance Optimization',
-        description:
-          'Website speed optimization, code splitting, lazy loading, and performance auditing to ensure fast, smooth user experiences.',
+        title: 'Deployment',
+        description: 'Deploying applications with Docker, GitHub Actions and Vercel.',
       },
     ],
   },
@@ -115,156 +109,153 @@ const en = {
     projectBadge: 'Project',
     problemLabel: 'Problem',
     solutionLabel: 'Solution',
-    liveDemo: 'Live Demo',
+    liveDemo: 'Live Site',
     sourceCode: 'Source Code',
     viewAll: 'View all on GitHub',
     items: [
       {
         title: 'Mazalat Riyadh',
         description:
-          'A production-ready real estate platform for listing and managing properties in Riyadh. Built with Next.js 14, featuring advanced search, property management dashboard, and responsive design.',
+          'A live business website for a shades and fences installation company in Riyadh, Saudi Arabia, built with Next.js as a freelance project.',
         problem:
-          'Property agents in Riyadh lacked a modern, centralized platform to showcase listings and reach buyers efficiently. Existing solutions were outdated, slow, and not mobile-friendly.',
+          'The company needed a professional online presence to showcase its services and reach customers searching for shade and fence installation in Riyadh.',
         solution:
-          'Built a modern, full-stack Next.js platform with a powerful admin dashboard, real-time search, and a responsive UI that works seamlessly across all devices.',
+          'Built and launched a fast, responsive, Arabic-first Next.js website with SEO-focused pages that present the services and make it easy for customers to get in touch.',
       },
       {
-        title: 'E-Commerce Backend API',
+        title: 'Arabic GPT',
         description:
-          'High-performance REST API for e-commerce platforms built with Django and Django REST Framework, featuring authentication, product management, and order processing.',
+          'An Arabic base language model (34.48M parameters) trained from scratch on ~500M tokens, with a local Arabic chat studio that runs fully offline.',
         problem:
-          'Clients needed a secure, scalable backend to power their e-commerce platforms with complex product catalogs and order management.',
+          'Most language models are trained mainly on English, and running Arabic models usually depends on external services.',
         solution:
-          'Developed a Django-based REST API with clean architecture, comprehensive authentication, and optimized database queries for high performance.',
+          'Built a resumable training pipeline (ingest → dedup → tokenizer → pack → train → evaluate → export) and an RTL chat studio with Flask and SSE streaming that runs locally on CPU or GPU.',
       },
       {
-        title: 'Flutter Delivery App',
+        title: 'YemenVision MTMC',
         description:
-          'Cross-platform mobile application for delivery services built with Flutter, featuring real-time tracking, push notifications, and offline support.',
+          'A computer vision system for vehicle detection, per-camera tracking, vehicle re-identification and multi-camera association, with a FastAPI backend and an Angular dashboard.',
         problem:
-          'Delivery businesses needed a single mobile app that works on both iOS and Android with real-time tracking and offline capabilities.',
+          'Following the same vehicle across several cameras requires detection, tracking and identity matching that can be verified and audited.',
         solution:
-          'Built a Flutter app with clean architecture, real-time location tracking, and offline-first data persistence using SQLite and Riverpod state management.',
+          'Developed an installable CV core with a verified model registry, plate OCR, camera-topology constraints and documented, honest evaluation status.',
       },
       {
-        title: 'Angular Enterprise Dashboard',
+        title: 'MedAI',
         description:
-          'Comprehensive admin dashboard for enterprise resource planning built with Angular, featuring role-based access, data visualization, and real-time analytics.',
+          'An Arabic clinical training platform: virtual patient simulator, lab and radiology unit, drug safety pharmacist and OSCE examiner.',
         problem:
-          'Enterprise clients needed a powerful, customizable dashboard to manage operations, monitor KPIs, and visualize data in real-time.',
+          'Medical students need realistic practice, but general chatbots can hallucinate drug interactions or leak the diagnosis.',
         solution:
-          'Developed an Angular-based dashboard with modular architecture, role-based access, and extensible widget system for custom reporting.',
+          'Designed a neuro-symbolic architecture: a deterministic clinical rules engine for drug safety and OSCE scoring, combined with open language models fine-tuned using LoRA adapters.',
+      },
+      {
+        title: 'Wjhati',
+        description:
+          'A passenger transport and parcel delivery system: Django REST backend, Flutter client app, and a smart scheduling engine.',
+        problem: 'Single rides are expensive and drivers often travel empty, especially on return trips.',
+        solution:
+          'Built a scheduling engine that clusters nearby requests with HDBSCAN, combines passengers and parcels in one shared trip, picks the nearest driver and optimizes the route.',
+      },
+      {
+        title: 'Adidas US Sales Analysis',
+        description: 'An interactive Power BI dashboard analyzing Adidas sales data in the United States.',
+        problem: 'Large sales datasets are hard to read and compare by region, product and sales channel.',
+        solution: 'Cleaned and modeled the data and built an interactive dashboard with clear KPIs and visuals.',
       },
     ],
   },
   skills: {
     label: 'Skills',
     title: 'Technologies I work with',
-    subtitle: 'A comprehensive toolkit spanning full-stack web, mobile, and cloud technologies.',
-    categoryNames: ['Languages', 'Frontend', 'Backend', 'Mobile', 'Databases', 'DevOps & Tools', 'Architecture'],
+    subtitle: 'Tools used in my real projects — across web, mobile, desktop, data and AI.',
+    categoryNames: ['Languages', 'Frontend', 'Backend', 'Mobile & Desktop', 'AI & Data', 'Databases', 'Tools & Infrastructure'],
   },
   experience: {
     label: 'Experience',
-    title: 'Career journey',
+    title: 'Professional journey',
     items: [
       {
-        role: 'Senior Full-Stack Developer',
-        company: 'Tech Solutions Inc.',
-        location: 'Riyadh, Saudi Arabia',
-        period: '2023 – Present',
+        role: 'Freelance Full-Stack Developer',
+        company: 'Self-employed',
+        location: 'Dhamar, Yemen · Remote',
+        period: 'Present',
         description:
-          'Leading development of enterprise web applications using Next.js, Angular, Django, and Flutter. Architecting scalable microservices and mentoring development teams.',
+          'Building websites, web applications, mobile apps and management systems for clients, from requirements through deployment.',
         achievements: [
-          'Led migration from legacy monolith to Next.js microservices architecture',
-          'Reduced page load times by 60% through optimization and code splitting',
-          'Mentored team of 5 junior developers on best practices',
-          'Built production-ready business website mazalat-riyadh.com with Next.js',
+          'Delivered mazalat-riyadh.com, a live Next.js business website for a company in Riyadh',
+          'Build backends with Django, FastAPI and PHP and front ends with Next.js, React and Angular',
+          'Develop Flutter mobile apps and C# desktop systems',
+          'Design databases and deploy projects with Docker, GitHub Actions and Vercel',
         ],
       },
       {
-        role: 'Full-Stack Developer',
-        company: 'Digital Agency Co.',
-        location: 'Riyadh, Saudi Arabia',
-        period: '2021 – 2023',
+        role: 'AI & Software Projects',
+        company: 'Open source on GitHub',
+        location: 'github.com/Al-Nahari',
+        period: 'Ongoing',
         description:
-          'Built and deployed multiple client-facing web and mobile applications using Django, FastAPI, Angular, and Flutter. Specialized in REST APIs and cross-platform development.',
+          'Designing and building independent projects in AI, computer vision, data analysis and software systems, published on GitHub.',
         achievements: [
-          'Delivered 15+ client projects across e-commerce, SaaS, and real estate domains',
-          'Built REST APIs with Django REST Framework and FastAPI',
-          'Developed cross-platform mobile apps with Flutter',
-          'Implemented CI/CD pipelines reducing deployment time by 70%',
-        ],
-      },
-      {
-        role: 'Mobile Developer',
-        company: 'StartupXYZ',
-        location: 'Remote',
-        period: '2020 – 2021',
-        description:
-          'Developed cross-platform mobile applications using Flutter and React Native. Collaborated with design and product teams.',
-        achievements: [
-          'Shipped 3 mobile apps with 10k+ downloads',
-          'Achieved 4.5+ star rating on App Store and Play Store',
-          'Implemented offline-first architecture for seamless UX',
-        ],
-      },
-      {
-        role: 'IT Engineer',
-        company: 'Government Entity',
-        location: 'Saudi Arabia',
-        period: '2019 – 2020',
-        description:
-          'Started professional career in IT engineering, managing infrastructure and developing internal tools with Python and Django.',
-        achievements: [
-          'Automated manual processes saving 20+ hours per week',
-          'Managed server infrastructure for 200+ employees',
-          'Developed internal dashboard for IT asset management with Django',
+          'Trained Arabic GPT, a 34.48M-parameter Arabic language model, from scratch',
+          'Built YemenVision MTMC for multi-camera vehicle tracking and re-identification',
+          'Designed MedAI, a neuro-symbolic Arabic clinical training platform',
+          'Built Wjhati, a ride-sharing and delivery system with HDBSCAN-based scheduling',
         ],
       },
     ],
   },
   education: {
     label: 'Education',
-    title: 'Academic background',
+    title: 'Education & training',
     items: [
       {
-        degree: 'Bachelor of Science in Information Technology',
-        institution: 'University Name',
-        location: 'Riyadh, Saudi Arabia',
-        period: '2015 – 2019',
-        description: 'Focused on software engineering, database systems, and web technologies. Graduated with honors.',
-        achievements: ['Graduated with honors', 'Capstone project on scalable web architectures', 'Active member of the Computer Science club'],
+        degree: 'AI Engineers Preparation Program',
+        institution: 'Government-sponsored program · Supervised by Dr. Khalid Al-Husseini',
+        location: 'Dhamar, Yemen',
+        period: 'In progress',
+        description:
+          'An intensive government-sponsored program for preparing AI engineers in Yemen, focused on building local capacity in artificial intelligence.',
+        achievements: ['Machine learning and deep learning', 'Applied AI projects', 'Currently enrolled'],
+      },
+      {
+        degree: 'Bachelor of Information Technology',
+        institution: 'Thamar University',
+        location: 'Dhamar, Yemen',
+        period: 'Graduated 2024–2025',
+        description:
+          'Studied software development, databases, networking and information systems.',
+        achievements: ['Software engineering', 'Database systems', 'Computer networks'],
       },
     ],
   },
   certifications: {
-    label: 'Certifications',
-    title: 'Professional credentials',
-    subtitle: 'Continuous learning is essential in tech. Here are some of my recent certifications.',
+    label: 'Training',
+    title: 'Training & programs',
+    subtitle: '',
     ctaText: "Interested in working together? Let's discuss your project.",
     ctaButton: 'Get in Touch',
-    items: [
-      { title: 'AWS Certified Developer – Associate', issuer: 'Amazon Web Services', date: '2024' },
-      { title: 'Meta Frontend Developer Professional Certificate', issuer: 'Meta (Coursera)', date: '2023' },
-      { title: 'Django for Everybody Specialization', issuer: 'University of Michigan (Coursera)', date: '2022' },
-      { title: 'Flutter & Dart – The Complete Guide', issuer: 'Udemy', date: '2022' },
-    ],
+    items: [] as { title: string; issuer: string; date: string }[],
   },
   contact: {
     label: 'Contact',
     titleLine1: "Let's work",
     titleLine2: 'together',
-    subtitle: "I'm always interested in hearing about new opportunities, exciting projects, or just having a chat about technology.",
+    subtitle: 'Have a project or an opportunity? Reach me by email, WhatsApp or Telegram.',
     availability: 'Available for freelance & full-time',
     connect: 'Connect',
     socials: [
-      { label: 'Email', value: 'hello@mohammed-alnahari.com' },
-      { label: 'LinkedIn', value: 'linkedin.com/in/mohammed-alnahari' },
-      { label: 'GitHub', value: 'github.com/mohammed-alnahari' },
+      { label: 'Email', value: 'm.ak.nahari.com@gmail.com' },
+      { label: 'WhatsApp', value: '+967 771 735 416' },
+      { label: 'Telegram', value: '@m_ak_nahari' },
+      { label: 'GitHub', value: 'github.com/Al-Nahari' },
+      { label: 'Facebook', value: 'Mohammed Abdulkarim Al-Nahari' },
+      { label: 'Instagram', value: '@m_ak_nahari' },
     ],
   },
   footer: {
-    tagline: 'IT Engineer and Full-Stack/Mobile Developer crafting exceptional digital experiences.',
+    name: 'Mohammed Al-Nahari',
+    tagline: 'Full-Stack Software Developer and AI Engineer from Dhamar, Yemen.',
     navTitle: 'Navigation',
     connectTitle: 'Connect',
     rights: 'All rights reserved.',
@@ -277,7 +268,7 @@ const en = {
     skills: 'Skills',
     experience: 'Experience',
     education: 'Education',
-    certifications: 'Certifications',
+    certifications: 'Training',
     contact: 'Contact',
   },
 }
