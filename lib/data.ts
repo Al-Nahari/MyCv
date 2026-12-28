@@ -1,8 +1,8 @@
-// Locale-independent facts: links, stacks and URLs. Text lives in lib/i18n/{en,ar}.ts.
+﻿// Locale-independent facts: links, stacks and URLs. Text lives in lib/i18n/{en,ar}.ts.
 
 export const profile = {
   nameEn: 'Mohammed Abdulkarim Al-Nahari',
-  nameAr: 'محمد عبدالكريم النهاري',
+  nameAr: 'Ù…Ø­Ù…Ø¯ Ø¹Ø¨Ø¯Ø§Ù„ÙƒØ±ÙŠÙ… Ø§Ù„Ù†Ù‡Ø§Ø±ÙŠ',
   email: 'm.ak.nahari.com@gmail.com',
   phone: '+967771735416',
   phoneDisplay: '+967 771 735 416',
@@ -21,30 +21,36 @@ export const siteUrl =
 
 export type ProjectSlug = 'mazalat' | 'arabicGpt' | 'yemenVision' | 'medai' | 'wjhati' | 'adidas'
 
-export const projectLinks: Record<ProjectSlug, { live?: string; repo?: string; stack: string[] }> = {
+export const projectLinks: Record<ProjectSlug, { live?: string; repo?: string; stack: string[]; flow: string[] }> = {
   mazalat: {
     live: 'https://mazalat-riyadh.com',
     stack: ['Next.js', 'React', 'Technical SEO', 'Arabic RTL', 'Responsive design'],
+    flow: ['Service pages', 'Next.js rendering', 'Technical SEO', 'Mobile-first UI', 'Call and WhatsApp'],
   },
   arabicGpt: {
     repo: 'https://github.com/Al-Nahari/Arabic-GPT',
     stack: ['Python', 'PyTorch', 'Flask', 'SSE', 'Google Colab'],
+    flow: ['Ingest', 'Dedup', 'Tokenizer', 'Pack', 'Train', 'Evaluate', 'Export', 'Local studio'],
   },
   yemenVision: {
     repo: 'https://github.com/Al-Nahari/YemenVision-MTMC',
     stack: ['Python', 'Object Detection', 'Tracking', 'ReID', 'OCR', 'FastAPI', 'Angular'],
+    flow: ['Video', 'Detector', 'Tracker', 'ReID', 'Topology', 'MTMC', 'Dashboard'],
   },
   medai: {
     repo: 'https://github.com/Al-Nahari/MedAi',
     stack: ['Python', 'LLMs', 'LoRA', 'Rules Engine', 'Google Colab'],
+    flow: ['Case file', 'Rules engine', 'Dual LoRA LLM', 'Leak guard', 'OSCE score'],
   },
   wjhati: {
     repo: 'https://github.com/Al-Nahari/wjhati_django',
     stack: ['Django REST Framework', 'Celery', 'PostgreSQL', 'Docker Compose', 'HDBSCAN', 'Flutter'],
+    flow: ['Requests', 'HDBSCAN clusters', 'Driver match', 'Route order', 'Shared trip'],
   },
   adidas: {
     repo: 'https://github.com/Al-Nahari/Analysis-Adidas-US-sales',
     stack: ['Power BI', 'Data Modeling', 'Data Visualization'],
+    flow: ['Raw sales', 'Cleaning', 'Data model', 'KPIs', 'Dashboard'],
   },
 }
 

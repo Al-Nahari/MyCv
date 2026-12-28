@@ -2,12 +2,14 @@ import type { ReactNode } from 'react'
 import Image from 'next/image'
 import {
   ArrowUpRight, Brain, Code2, Database, Eye, Github, GraduationCap, LineChart, Mail, MapPin, MessageCircle,
-  Search, Server, Smartphone, Sparkles, Wrench, Globe, Cpu, Briefcase, Send, Facebook, Instagram,
+  Search, Server, Smartphone, Sparkles, Wrench, Globe, Cpu, Briefcase, Send, Facebook, Instagram, GitBranch,
 } from 'lucide-react'
 import NeuralCanvas from '@/components/neural-canvas'
 import PrintButton from '@/components/print-button'
 import { CountUp, RoleRotator, Spotlight, Terminal } from '@/components/motion-bits'
-import { ChartVisual, CodeVisual, PhoneVisual, ProjectMock, ScoreVisual, VisionVisual } from '@/components/visuals'
+import {
+  CodeVisual, DataVisual, DevOpsVisual, PhoneVisual, ProjectMock, SeoVisual, TokenizerVisual, VisionVisual,
+} from '@/components/visuals'
 import { archive, featuredOrder, profile, projectLinks, skillGroups, type SectionId, type SkillKey } from '@/lib/data'
 import type { Dictionary } from '@/lib/i18n/en'
 import photo from '@/assets/mohammed.jpg'
@@ -171,23 +173,29 @@ export function Expertise({ dict }: { dict: Dictionary }) {
     <Section id="expertise">
       <SectionHead id="expertise" eyebrow={dict.ui.nav.expertise} title={dict.home.expertiseTitle} body={dict.home.expertiseBody} />
       <Spotlight className="bento">
-        <Card icon={<Brain size={18} />} title={b.llm.title} body={b.llm.body} className="lg:col-span-4 lg:row-span-2">
-          <Terminal title={dict.home.terminalTitle} />
+        <Card icon={<Brain size={18} />} title={b.llm.title} body={b.llm.body} className="md:col-span-2 lg:col-span-4 lg:row-span-2">
+          <div className="space-y-4">
+            <Terminal title={dict.home.terminalTitle} />
+            <TokenizerVisual />
+          </div>
         </Card>
-        <Card icon={<Eye size={18} />} title={b.vision.title} body={b.vision.body} className="lg:col-span-2">
+        <Card icon={<Eye size={18} />} title={b.vision.title} body={b.vision.body} className="lg:col-span-2 lg:row-span-2">
           <VisionVisual />
-        </Card>
-        <Card icon={<Search size={18} />} title={b.seo.title} body={b.seo.body} className="lg:col-span-2">
-          <ScoreVisual labels={['Performance', 'Accessibility', 'Best practices', 'SEO']} />
         </Card>
         <Card icon={<Code2 size={18} />} title={b.fullstack.title} body={b.fullstack.body} className="lg:col-span-2">
           <CodeVisual />
         </Card>
+        <Card icon={<Search size={18} />} title={b.seo.title} body={b.seo.body} className="lg:col-span-2">
+          <SeoVisual />
+        </Card>
+        <Card icon={<LineChart size={18} />} title={b.data.title} body={b.data.body} className="lg:col-span-2">
+          <DataVisual />
+        </Card>
         <Card icon={<Smartphone size={18} />} title={b.mobile.title} body={b.mobile.body} className="lg:col-span-2">
           <PhoneVisual />
         </Card>
-        <Card icon={<LineChart size={18} />} title={b.data.title} body={b.data.body} className="lg:col-span-2">
-          <ChartVisual />
+        <Card icon={<GitBranch size={18} />} title={b.devops.title} body={b.devops.body} className="md:col-span-2 lg:col-span-4">
+          <DevOpsVisual />
         </Card>
       </Spotlight>
     </Section>
@@ -244,8 +252,23 @@ export function Projects({ dict }: { dict: Dictionary }) {
                     )}
                   </div>
                 </div>
-                <div className="mock-stage">
-                  <ProjectMock slug={slug} />
+                <div className="space-y-4">
+                  <div className="mock-stage">
+                    <ProjectMock slug={slug} />
+                  </div>
+                  <div className="flow-box">
+                    <p className="text-xs font-semibold text-[var(--muted)]">{dict.ui.architecture}</p>
+                    <ol className="flow" dir="ltr">
+                      {links.flow.map((step, s) => (
+                        <li key={step} className="flow-step">
+                          <span className="flow-node" style={{ animationDelay: `${s * 140}ms` }}>
+                            {step}
+                          </span>
+                          {s < links.flow.length - 1 && <span className="flow-arrow" aria-hidden="true" />}
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
                 </div>
               </div>
             </article>
@@ -316,7 +339,10 @@ export function Skills({ dict }: { dict: Dictionary }) {
           <article key={g.key} className="spot card">
             <div className="flex items-center gap-3">
               <span className="icon-badge">{skillIcons[g.key]}</span>
-              <h3 className="font-semibold text-white">{dict.skills[g.key]}</h3>
+              <h3 className="flex-1 font-semibold text-white">{dict.skills[g.key]}</h3>
+              <span className="rounded-md bg-white/5 px-2 py-0.5 font-mono text-xs text-[var(--muted)]" dir="ltr">
+                {g.items.length}
+              </span>
             </div>
             <Chips items={g.items} className="mt-5" />
           </article>

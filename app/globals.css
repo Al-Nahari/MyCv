@@ -650,6 +650,158 @@
     transform: translateY(-2px);
   }
 
+  /* ---------- Specialist panels ---------- */
+  .panel {
+    @apply rounded-2xl p-4;
+    background: #080b14;
+    border: 1px solid var(--border);
+  }
+  .panel-label {
+    @apply flex items-center justify-between gap-3 font-mono text-[0.68rem];
+    color: #aab3c7;
+  }
+  .tok {
+    @apply inline-flex flex-col items-center rounded-md px-1.5 pb-0.5 pt-1 text-[0.8rem] leading-tight;
+    border: 1px solid transparent;
+  }
+  .tok-id {
+    @apply font-mono text-[0.55rem] opacity-70;
+  }
+  .tok-a {
+    color: #c7d6ff;
+    background: rgba(62, 123, 250, 0.16);
+    border-color: rgba(62, 123, 250, 0.35);
+  }
+  .tok-b {
+    color: #ddd0ff;
+    background: rgba(139, 92, 246, 0.16);
+    border-color: rgba(139, 92, 246, 0.35);
+  }
+  .tok-c {
+    color: #c5f5fd;
+    background: rgba(34, 211, 238, 0.13);
+    border-color: rgba(34, 211, 238, 0.32);
+  }
+  .tok-d {
+    color: #ffe3a6;
+    background: rgba(254, 188, 46, 0.12);
+    border-color: rgba(254, 188, 46, 0.3);
+  }
+  .prob-bar {
+    background: var(--grad);
+    transform-origin: left;
+    animation: grow 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .mini-table {
+    @apply w-full font-mono text-[0.7rem];
+    border-collapse: collapse;
+    color: #aab3c7;
+  }
+  .mini-table th {
+    @apply pb-1.5 text-start font-medium;
+    color: #6b7489;
+  }
+  .mini-table td {
+    @apply py-1.5;
+    border-top: 1px solid var(--border);
+  }
+  .mini-table td:first-child {
+    @apply text-white;
+  }
+  .arch {
+    @apply flex items-center gap-1.5;
+  }
+  .arch-node {
+    @apply shrink-0 rounded-md px-2 py-1 font-mono text-[0.65rem] text-white;
+    background: #121a30;
+    border: 1px solid #2a3660;
+  }
+  .arch-link {
+    @apply h-px min-w-[0.75rem] flex-1;
+    background: linear-gradient(90deg, #3e7bfa, #22d3ee);
+  }
+  .c-n {
+    color: #f78c6c;
+  }
+  .desk {
+    @apply w-44 overflow-hidden rounded-xl;
+    background: #0a0e19;
+    border: 1px solid var(--border-strong);
+  }
+  .filter-chip {
+    @apply rounded-md px-2 py-0.5 text-[0.66rem] font-medium;
+    color: #aab3c7;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+  }
+  .filter-chip.is-on {
+    color: #fff;
+    background: rgba(62, 123, 250, 0.2);
+    border-color: rgba(62, 123, 250, 0.5);
+  }
+  .ci-step {
+    @apply inline-flex items-center gap-2 rounded-lg px-2.5 py-1.5;
+    background: rgba(40, 200, 64, 0.08);
+    border: 1px solid rgba(40, 200, 64, 0.3);
+    animation: pop 500ms ease-out both;
+  }
+  .ci-check {
+    @apply grid h-4 w-4 place-items-center rounded-full text-[0.6rem] font-bold;
+    color: #05270f;
+    background: var(--ok);
+  }
+  .ci-link {
+    @apply mx-1 h-px w-4;
+    background: rgba(40, 200, 64, 0.5);
+  }
+
+  /* Project architecture flow */
+  .flow-box {
+    @apply rounded-2xl px-4 py-3.5;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px dashed var(--border-strong);
+  }
+  .flow {
+    @apply mt-2.5 flex flex-wrap items-center gap-y-2;
+  }
+  .flow-step {
+    @apply flex items-center;
+  }
+  .flow-node {
+    @apply rounded-md px-2 py-1 font-mono text-[0.7rem] text-white;
+    background: #111933;
+    border: 1px solid #2a3660;
+    animation: pop 450ms ease-out both;
+  }
+  .flow-arrow {
+    @apply relative mx-1.5 h-px w-4;
+    background: #3e7bfa;
+  }
+  .flow-arrow::after {
+    content: '';
+    position: absolute;
+    right: -1px;
+    top: -3px;
+    border: 3.5px solid transparent;
+    border-left: 5px solid #3e7bfa;
+    border-right: 0;
+  }
+
+  /* Pipeline connector */
+  @media (min-width: 1024px) {
+    .pipeline::before {
+      content: '';
+      position: absolute;
+      top: 2.35rem;
+      inset-inline: 2.5rem;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(62, 123, 250, 0.6), rgba(139, 92, 246, 0.6), rgba(34, 211, 238, 0.6), transparent);
+    }
+    .pipeline-step {
+      background: #090d17;
+    }
+  }
+
   [dir='rtl'] .flip-rtl {
     transform: scaleX(-1);
   }
@@ -800,6 +952,17 @@
 @keyframes ring {
   to {
     stroke-dashoffset: 0;
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.97);
   }
 }
 @keyframes palette-in {
